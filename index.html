@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FUNDÉCORS - 专业大功率厚膜电阻制造商，提供高品质厚膜电阻、功率电阻、精密电阻产品">
+    <meta name="keywords" content="大功率厚膜电阻,厚膜电阻,功率电阻,精密电阻,FUNDÉCORS,电阻器">
+    <title>FUNDÉCORS - 专业大功率厚膜电阻制造商</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="#">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <h1>FUNDÉCORS</h1>
+                    <span class="tagline" data-zh="专业厚膜电阻制造商" data-en="Professional Thick Film Resistor Manufacturer">专业厚膜电阻制造商</span>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#home" class="nav-link active" data-zh="首页" data-en="Home">首页</a></li>
+                        <li><a href="products.html" class="nav-link" data-zh="产品中心" data-en="Products">产品中心</a></li>
+                        <li><a href="about.html" class="nav-link" data-zh="关于我们" data-en="About Us">关于我们</a></li>
+                        <li><a href="technology.html" class="nav-link" data-zh="技术支持" data-en="Technology">技术支持</a></li>
+                        <li><a href="news.html" class="nav-link" data-zh="新闻资讯" data-en="News">新闻资讯</a></li>
+                        <li><a href="contact.html" class="nav-link" data-zh="联系我们" data-en="Contact">联系我们</a></li>
+                    </ul>
+                </nav>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="zh">中文</button>
+                    <button class="lang-btn" data-lang="en">English</button>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主轮播横幅 -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="hero-content">
+                    <h2 data-zh="大功率厚膜电阻专家" data-en="High Power Thick Film Resistor Expert">大功率厚膜电阻专家</h2>
+                    <p data-zh="专注研发生产高品质大功率厚膜电阻，为工业电子提供可靠解决方案" data-en="Specializing in R&D and production of high-quality high-power thick film resistors, providing reliable solutions for industrial electronics">专注研发生产高品质大功率厚膜电阻，为工业电子提供可靠解决方案</p>
+                    <div class="hero-buttons">
+                        <a href="products.html" class="btn btn-primary" data-zh="查看产品" data-en="View Products">查看产品</a>
+                        <a href="#taobao-order" class="btn btn-secondary" data-zh="淘宝下单" data-en="Order on Taobao">淘宝下单</a>
+                    </div>
+                </div>
+                <div class="hero-bg" style="background-image: url('images/company/comp1.png'); background-size: cover; background-position: center;"></div>
+            </div>
+            <div class="slide">
+                <div class="hero-content">
+                    <h2 data-zh="工业级精密电阻" data-en="Industrial Grade Precision Resistors">工业级精密电阻</h2>
+                    <p data-zh="高精度、高稳定性、长寿命，满足严苛的工业环境需求" data-en="High precision, high stability, long lifespan, meeting demanding industrial environment requirements">高精度、高稳定性、长寿命，满足严苛的工业环境需求</p>
+                    <div class="hero-buttons">
+                        <a href="#technology" class="btn btn-primary" data-zh="技术规格" data-en="Technical Specifications">技术规格</a>
+                        <a href="#taobao-order" class="btn btn-secondary" data-zh="淘宝下单" data-en="Order on Taobao">淘宝下单</a>
+                    </div>
+                </div>
+                <div class="hero-bg" style="background-image: url('images/company/comp2.png'); background-size: cover; background-position: center;"></div>
+            </div>
+        </div>
+        <div class="hero-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+        </div>
+    </section>
+
+    <!-- 淘宝下单区域 -->
+    <section id="taobao-order" class="taobao-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-zh="淘宝官方店铺" data-en="Official Taobao Store">淘宝官方店铺</h2>
+                <p data-zh="便捷下单，快速发货，品质保证" data-en="Convenient ordering, fast shipping, quality guaranteed">便捷下单，快速发货，品质保证</p>
+            </div>
+            <div class="taobao-container">
+                <div class="taobao-card">
+                    <div class="taobao-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 data-zh="官方淘宝店铺" data-en="Official Taobao Store">官方淘宝店铺</h3>
+                    <p data-zh="正品保证，七天无理由退换" data-en="Genuine products guaranteed, 7-day no-reason returns">正品保证，七天无理由退换</p>
+                    <button class="btn btn-primary taobao-btn" onclick="openTaobao()" data-zh="立即下单" data-en="Order Now">
+                        <i class="fab fa-qq"></i> <span>立即下单</span>
+                    </button>
+                </div>
+                <div class="taobao-info">
+                    <div class="info-item">
+                        <i class="fas fa-truck"></i>
+                        <span data-zh="24小时内发货" data-en="Ships within 24 hours">24小时内发货</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span data-zh="正品保障" data-en="Authenticity Guaranteed">正品保障</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-headset"></i>
+                        <span data-zh="在线客服" data-en="Online Customer Service">在线客服</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品特色 -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-zh="产品特色" data-en="Product Features">产品特色</h2>
+                <p data-zh="专业制造，品质保证" data-en="Professional Manufacturing, Quality Guaranteed">专业制造，品质保证</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 data-zh="大功率设计" data-en="High Power Design">大功率设计</h3>
+                    <p data-zh="功率范围从1W到5000W，满足各种大功率应用需求，采用优质陶瓷基板，散热性能优异" data-en="Power range from 1W to 5000W, meeting various high-power application requirements, using high-quality ceramic substrates with excellent heat dissipation">功率范围从1W到5000W，满足各种大功率应用需求，采用优质陶瓷基板，散热性能优异</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 data-zh="精密制造" data-en="Precision Manufacturing">精密制造</h3>
+                    <p data-zh="阻值精度可达±0.1%，温度系数低至±50ppm/°C，确保电路稳定可靠运行" data-en="Resistance accuracy up to ±0.1%, temperature coefficient as low as ±50ppm/°C, ensuring stable and reliable circuit operation">阻值精度可达±0.1%，温度系数低至±50ppm/°C，确保电路稳定可靠运行</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 data-zh="稳定可靠" data-en="Stable and Reliable">稳定可靠</h3>
+                    <p data-zh="采用特殊厚膜工艺，耐高温、耐潮湿、耐冲击，使用寿命长达10年以上" data-en="Using special thick film process, resistant to high temperature, moisture, and impact, with service life over 10 years">采用特殊厚膜工艺，耐高温、耐潮湿、耐冲击，使用寿命长达10年以上</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 data-zh="定制服务" data-en="Custom Service">定制服务</h3>
+                    <p data-zh="可根据客户需求定制特殊规格，包括阻值、功率、尺寸、引脚形式等参数" data-en="Can customize special specifications according to customer requirements, including resistance, power, size, pin form and other parameters">可根据客户需求定制特殊规格，包括阻值、功率、尺寸、引脚形式等参数</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 主推产品 -->
+    <section id="featured-products" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-zh="主推产品" data-en="Featured Products">主推产品</h2>
+                <p data-zh="精选优质产品，满足多样化需求" data-en="Selected high-quality products meeting diverse requirements">精选优质产品，满足多样化需求</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/products/prod1.jpg" alt="大功率厚膜电阻">
+                    </div>
+                    <div class="product-info">
+                        <h3 data-zh="FTH系列大功率厚膜电阻" data-en="FTH Series High Power Thick Film Resistors">FTH系列大功率厚膜电阻</h3>
+                        <p class="product-desc" data-zh="功率范围：5W-1000W<br>阻值范围：1Ω-1MΩ<br>精度：±1%, ±5%" data-en="Power Range: 5W-1000W<br>Resistance Range: 1Ω-1MΩ<br>Accuracy: ±1%, ±5%">功率范围：5W-1000W<br>阻值范围：1Ω-1MΩ<br>精度：±1%, ±5%</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check"></i> <span data-zh="高可靠性设计" data-en="High reliability design">高可靠性设计</span></li>
+                            <li><i class="fas fa-check"></i> <span data-zh="优异散热性能" data-en="Excellent heat dissipation">优异散热性能</span></li>
+                            <li><i class="fas fa-check"></i> <span data-zh="多种封装形式" data-en="Multiple package types">多种封装形式</span></li>
+                        </ul>
+                        <a href="#products" class="btn btn-outline" data-zh="查看详情" data-en="View Details">查看详情</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/products/prod2.jpg" alt="精密厚膜电阻">
+                    </div>
+                    <div class="product-info">
+                        <h3 data-zh="FTP系列精密厚膜电阻" data-en="FTP Series Precision Thick Film Resistors">FTP系列精密厚膜电阻</h3>
+                        <p class="product-desc" data-zh="功率范围：0.5W-10W<br>阻值范围：0.1Ω-10MΩ<br>精度：±0.1%, ±0.5%, ±1%" data-en="Power Range: 0.5W-10W<br>Resistance Range: 0.1Ω-10MΩ<br>Accuracy: ±0.1%, ±0.5%, ±1%">功率范围：0.5W-10W<br>阻值范围：0.1Ω-10MΩ<br>精度：±0.1%, ±0.5%, ±1%</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check"></i> <span data-zh="高精度阻值" data-en="High precision resistance">高精度阻值</span></li>
+                            <li><i class="fas fa-check"></i> <span data-zh="低温度系数" data-en="Low temperature coefficient">低温度系数</span></li>
+                            <li><i class="fas fa-check"></i> <span data-zh="长期稳定性" data-en="Long-term stability">长期稳定性</span></li>
+                        </ul>
+                        <a href="#products" class="btn btn-outline" data-zh="查看详情" data-en="View Details">查看详情</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/products/prod3.jpg" alt="高压厚膜电阻">
+                    </div>
+                    <div class="product-info">
+                        <h3 data-zh="FHV系列高压厚膜电阻" data-en="FHV Series High Voltage Thick Film Resistors">FHV系列高压厚膜电阻</h3>
+                        <p class="product-desc" data-zh="电压范围：1kV-50kV<br>功率范围：1W-500W<br>特殊高压绝缘设计" data-en="Voltage Range: 1kV-50kV<br>Power Range: 1W-500W<br>Special high voltage insulation design">电压范围：1kV-50kV<br>功率范围：1W-500W<br>特殊高压绝缘设计</p>
+                        <ul class="product-specs">
+                            <li><i class="fas fa-check"></i> <span data-zh="高耐压性能" data-en="High voltage withstand performance">高耐压性能</span></li>
+                            <li><i class="fas fa-check"></i> <span data-zh="安全绝缘" data-en="Safety insulation">安全绝缘</span></li>
+                            <li><i class="fas fa-check"></i> <span data-zh="特殊涂层" data-en="Special coating">特殊涂层</span></li>
+                        </ul>
+                        <a href="#products" class="btn btn-outline" data-zh="查看详情" data-en="View Details">查看详情</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#products" class="btn btn-primary btn-large" data-zh="查看更多产品" data-en="View More Products">查看更多产品</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 应用领域 -->
+    <section class="applications">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-zh="应用领域" data-en="Applications">应用领域</h2>
+                <p data-zh="广泛应用于各个工业领域" data-en="Widely used in various industrial fields">广泛应用于各个工业领域</p>
+            </div>
+            <div class="applications-grid">
+                <div class="application-item">
+                    <div class="application-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3 data-zh="工业控制" data-en="Industrial Control">工业控制</h3>
+                    <p data-zh="变频器、伺服驱动、PLC控制等工业自动化设备" data-en="Frequency converters, servo drives, PLC control and other industrial automation equipment">变频器、伺服驱动、PLC控制等工业自动化设备</p>
+                </div>
+                <div class="application-item">
+                    <div class="application-icon">
+                        <i class="fas fa-charging-station"></i>
+                    </div>
+                    <h3 data-zh="电力电子" data-en="Power Electronics">电力电子</h3>
+                    <p data-zh="电源转换、UPS系统、新能源设备、充电桩" data-en="Power conversion, UPS systems, new energy equipment, charging stations">电源转换、UPS系统、新能源设备、充电桩</p>
+                </div>
+                <div class="application-item">
+                    <div class="application-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 data-zh="汽车电子" data-en="Automotive Electronics">汽车电子</h3>
+                    <p data-zh="电动汽车、混合动力汽车、汽车充电系统" data-en="Electric vehicles, hybrid vehicles, automotive charging systems">电动汽车、混合动力汽车、汽车充电系统</p>
+                </div>
+                <div class="application-item">
+                    <div class="application-icon">
+                        <i class="fas fa-satellite-dish"></i>
+                    </div>
+                    <h3 data-zh="通信设备" data-en="Communication Equipment">通信设备</h3>
+                    <p data-zh="基站电源、通信设备、射频功放" data-en="Base station power, communication equipment, RF power amplifiers">基站电源、通信设备、射频功放</p>
+                </div>
+                <div class="application-item">
+                    <div class="application-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 data-zh="医疗设备" data-en="Medical Equipment">医疗设备</h3>
+                    <p data-zh="医疗电源、检测设备、诊断仪器" data-en="Medical power supplies, testing equipment, diagnostic instruments">医疗电源、检测设备、诊断仪器</p>
+                </div>
+                <div class="application-item">
+                    <div class="application-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 data-zh="航空航天" data-en="Aerospace">航空航天</h3>
+                    <p data-zh="航空电源、航天设备、军工产品" data-en="Aviation power supplies, aerospace equipment, military products">航空电源、航天设备、军工产品</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 公司优势 -->
+    <section class="advantages">
+        <div class="container">
+            <div class="advantages-content">
+                <div class="advantages-text">
+                    <h2 data-zh="为什么选择FUNDÉCORS？" data-en="Why Choose FUNDÉCORS?">为什么选择FUNDÉCORS？</h2>
+                    <p data-zh="FUNDÉCORS拥有超过20年的厚膜电阻制造经验，致力于为全球客户提供高品质、高性能的电阻产品。我们采用先进的生产工艺和严格的质量控制体系，确保每一个产品都符合最高标准。" data-en="FUNDÉCORS has over 20 years of experience in thick film resistor manufacturing, dedicated to providing global customers with high-quality, high-performance resistor products. We use advanced production processes and strict quality control systems to ensure every product meets the highest standards.">FUNDÉCORS拥有超过20年的厚膜电阻制造经验，致力于为全球客户提供高品质、高性能的电阻产品。我们采用先进的生产工艺和严格的质量控制体系，确保每一个产品都符合最高标准。</p>
+                    <div class="advantages-list">
+                        <div class="advantage-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4 data-zh="ISO9001认证" data-en="ISO9001 Certified">ISO9001认证</h4>
+                                <p data-zh="严格遵循国际质量管理体系" data-en="Strictly follow international quality management system">严格遵循国际质量管理体系</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4 data-zh="专业团队" data-en="Professional Team">专业团队</h4>
+                                <p data-zh="经验丰富的工程师和技术专家" data-en="Experienced engineers and technical experts">经验丰富的工程师和技术专家</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <h4 data-zh="全球服务" data-en="Global Service">全球服务</h4>
+                                <p data-zh="产品远销50多个国家和地区" data-en="Products sold to more than 50 countries and regions">产品远销50多个国家和地区</p>
+                            </div>
+                        </div>
+                        <div class="advantage-item">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <h4 data-zh="技术支持" data-en="Technical Support">技术支持</h4>
+                                <p data-zh="7×24小时专业技术支持" data-en="7×24 hours professional technical support">7×24小时专业技术支持</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="advantages-image">
+                    <img src="images/company/comp1.png" alt="FUNDÉCORS工厂">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 新闻资讯 -->
+    <section id="news" class="news">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-zh="新闻资讯" data-en="News & Updates">新闻资讯</h2>
+                <p data-zh="了解最新动态和技术趋势" data-en="Learn about the latest developments and technology trends">了解最新动态和技术趋势</p>
+            </div>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-date">2024-12-01</div>
+                    <h3 data-zh="FUNDÉCORS推出新一代超低TCR厚膜电阻" data-en="FUNDÉCORS Launches New Generation Ultra-Low TCR Thick Film Resistors">FUNDÉCORS推出新一代超低TCR厚膜电阻</h3>
+                    <p data-zh="全新研发的超低温度系数厚膜电阻，TCR可达±10ppm/°C，为高精度应用提供更好的温度稳定性..." data-en="Newly developed ultra-low temperature coefficient thick film resistors with TCR as low as ±10ppm/°C, providing better temperature stability for high-precision applications...">全新研发的超低温度系数厚膜电阻，TCR可达±10ppm/°C，为高精度应用提供更好的温度稳定性...</p>
+                    <a href="#" class="read-more" data-zh="阅读更多" data-en="Read More">阅读更多</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2024-11-15</div>
+                    <h3 data-zh="公司通过ISO14001环境管理体系认证" data-en="Company Obtains ISO14001 Environmental Management System Certification">公司通过ISO14001环境管理体系认证</h3>
+                    <p data-zh="FUNDÉCORS正式通过ISO14001环境管理体系认证，体现了公司对环境保护的责任承诺..." data-en="FUNDÉCORS has officially obtained ISO14001 environmental management system certification, reflecting the company's commitment to environmental protection...">FUNDÉCORS正式通过ISO14001环境管理体系认证，体现了公司对环境保护的责任承诺...</p>
+                    <a href="#" class="read-more" data-zh="阅读更多" data-en="Read More">阅读更多</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2024-11-01</div>
+                    <h3 data-zh="参加2024年慕尼黑电子展" data-en="Participating in Electronica 2024 Munich">参加2024年慕尼黑电子展</h3>
+                    <p data-zh="FUNDÉCORS将参展2024年慕尼黑电子展，展示最新的大功率厚膜电阻产品系列..." data-en="FUNDÉCORS will exhibit at Electronica 2024 Munich, showcasing the latest high-power thick film resistor product series...">FUNDÉCORS将参展2024年慕尼黑电子展，展示最新的大功率厚膜电阻产品系列...</p>
+                    <a href="#" class="read-more" data-zh="阅读更多" data-en="Read More">阅读更多</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FUNDÉCORS</h3>
+                    <p data-zh="专业大功率厚膜电阻制造商，致力于为客户提供高品质、高性能的电阻产品。" data-en="Professional high-power thick film resistor manufacturer, dedicated to providing customers with high-quality, high-performance resistor products.">专业大功率厚膜电阻制造商，致力于为客户提供高品质、高性能的电阻产品。</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-wechat"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 data-zh="产品中心" data-en="Products">产品中心</h3>
+                    <ul>
+                        <li><a href="#products" data-zh="大功率厚膜电阻" data-en="High Power Thick Film Resistors">大功率厚膜电阻</a></li>
+                        <li><a href="#products" data-zh="精密厚膜电阻" data-en="Precision Thick Film Resistors">精密厚膜电阻</a></li>
+                        <li><a href="#products" data-zh="高压厚膜电阻" data-en="High Voltage Thick Film Resistors">高压厚膜电阻</a></li>
+                        <li><a href="#products" data-zh="定制电阻" data-en="Custom Resistors">定制电阻</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-zh="技术支持" data-en="Technical Support">技术支持</h3>
+                    <ul>
+                        <li><a href="#technology" data-zh="技术规格" data-en="Technical Specifications">技术规格</a></li>
+                        <li><a href="#technology" data-zh="产品选型" data-en="Product Selection">产品选型</a></li>
+                        <li><a href="#technology" data-zh="应用指南" data-en="Application Guide">应用指南</a></li>
+                        <li><a href="#technology" data-zh="下载中心" data-en="Download Center">下载中心</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-zh="联系我们" data-en="Contact Us">联系我们</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +86-400-888-8888</li>
+                        <li><i class="fas fa-envelope"></i> info@fundecors.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-zh="中国广东省深圳市科技园南区" data-en="Science Park South, Shenzhen, Guangdong Province, China">中国广东省深圳市科技园南区</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FUNDÉCORS. All rights reserved. | <a href="#" style="color: #fff;" data-zh="隐私政策" data-en="Privacy Policy">隐私政策</a> | <a href="#" style="color: #fff;" data-zh="网站地图" data-en="Sitemap">网站地图</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

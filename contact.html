@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="联系FUNDÉCORS - 大功率厚膜电阻制造商，提供技术咨询、样品申请、商务合作等服务">
+    <meta name="keywords" content="FUNDÉCORS联系方式,厚膜电阻咨询,电阻样品申请,技术支持,商务合作">
+    <title>联系我们 - FUNDÉCORS 专业大功率厚膜电阻</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="#">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* 联系页面特定样式 */
+        .page-header {
+            background: linear-gradient(135deg, #4682B4 0%, #5F9EA0 100%);
+            color: white;
+            padding: 120px 0 80px;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .page-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .contact-section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .contact-form {
+            background: #f8f9fa;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+        
+        .contact-info {
+            padding: 40px;
+        }
+        
+        .contact-form h2,
+        .contact-info h2 {
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #333;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            font-family: 'Roboto', 'Microsoft YaHei', Arial, sans-serif;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102,126,234,0.1);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .required-star {
+            color: #e74c3c;
+        }
+        
+        .contact-methods {
+            margin-bottom: 40px;
+        }
+        
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 20px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .contact-method:last-child {
+            border-bottom: none;
+        }
+        
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+        }
+        
+        .contact-details h3 {
+            font-size: 1.2rem;
+            color: #333;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .contact-details p {
+            color: #666;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+        
+        .map-section {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+        
+        .map-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .map-wrapper {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            height: 500px;
+            position: relative;
+        }
+        
+        .map-placeholder {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+        
+        .office-info {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin-top: -50px;
+            position: relative;
+            z-index: 10;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .office-info h3 {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .office-address {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .office-address i {
+            color: #667eea;
+            font-size: 1.2rem;
+            margin-top: 3px;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102,126,234,0.3);
+        }
+        
+        .submit-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        
+        .faq-section {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f8f9fa;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            color: #333;
+        }
+        
+        .faq-question:hover {
+            background: #e9ecef;
+        }
+        
+        .faq-question.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .faq-arrow {
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-question.active .faq-arrow {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            background: white;
+        }
+        
+        .faq-answer.active {
+            padding: 20px;
+            max-height: 300px;
+        }
+        
+        .success-message {
+            background: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #c3e6cb;
+            display: none;
+        }
+        
+        .error-message {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #f5c6cb;
+            display: none;
+        }
+        
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2rem;
+            }
+            
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-form {
+                padding: 30px 20px;
+            }
+            
+            .contact-info {
+                padding: 30px 20px;
+            }
+            
+            .map-wrapper {
+                height: 350px;
+            }
+            
+            .office-info {
+                margin: 20px;
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <h1><a href="index.html" style="text-decoration: none; color: white;">FUNDÉCORS</a></h1>
+                    <span class="tagline">专业厚膜电阻制造商</span>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html" data-zh="首页" data-en="Home">首页</a></li>
+                        <li><a href="products.html" data-zh="产品中心" data-en="Products">产品中心</a></li>
+                        <li><a href="about.html" data-zh="关于我们" data-en="About Us">关于我们</a></li>
+                        <li><a href="technology.html" data-zh="技术支持" data-en="Technology">技术支持</a></li>
+                        <li><a href="news.html" data-zh="新闻资讯" data-en="News">新闻资讯</a></li>
+                        <li><a href="contact.html" class="active" data-zh="联系我们" data-en="Contact Us">联系我们</a></li>
+                    </ul>
+                </nav>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="zh">中文</button>
+                    <button class="lang-btn" data-lang="en">English</button>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面头部 -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-zh="联系我们" data-en="Contact Us">联系我们</h1>
+            <p data-zh="专业技术团队随时为您提供咨询服务，期待与您合作共赢" 
+               data-en="Our professional technical team is ready to provide consulting services, looking forward to win-win cooperation with you">
+               专业技术团队随时为您提供咨询服务，期待与您合作共赢</p>
+        </div>
+    </section>
+
+    <!-- 联系表单和信息 -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <!-- 联系表单 -->
+                <div class="contact-form">
+                    <h2 data-zh="在线咨询" data-en="Online Consultation">在线咨询</h2>
+                    
+                    <div id="successMessage" class="success-message">
+                        <i class="fas fa-check-circle"></i> <span data-zh="消息发送成功！我们会尽快与您联系。" data-en="Message sent successfully! We will contact you soon.">消息发送成功！我们会尽快与您联系。</span>
+                    </div>
+                    
+                    <div id="errorMessage" class="error-message">
+                        <i class="fas fa-exclamation-circle"></i> <span data-zh="发送失败，请检查信息后重试。" data-en="Sending failed, please check the information and try again.">发送失败，请检查信息后重试。</span>
+                    </div>
+                    
+                    <form id="contactForm" onsubmit="handleSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" data-zh="姓名" data-en="Name">姓名 <span class="required-star">*</span></label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company" data-zh="公司名称" data-en="Company Name">公司名称</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email" data-zh="邮箱" data-en="Email">邮箱 <span class="required-star">*</span></label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" data-zh="电话" data-en="Phone">电话 <span class="required-star">*</span></label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" data-zh="咨询类型" data-en="Inquiry Type">咨询类型 <span class="required-star">*</span></label>
+                            <select id="subject" name="subject" required>
+                                <option value="" data-zh="请选择咨询类型" data-en="Please select inquiry type">请选择咨询类型</option>
+                                <option value="product" data-zh="产品咨询" data-en="Product Inquiry">产品咨询</option>
+                                <option value="technical" data-zh="技术支持" data-en="Technical Support">技术支持</option>
+                                <option value="sample" data-zh="样品申请" data-en="Sample Request">样品申请</option>
+                                <option value="custom" data-zh="定制需求" data-en="Custom Requirements">定制需求</option>
+                                <option value="cooperation" data-zh="商务合作" data-en="Business Cooperation">商务合作</option>
+                                <option value="other" data-zh="其他" data-en="Other">其他</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" data-zh="详细描述" data-en="Detailed Description">详细描述 <span class="required-star">*</span></label>
+                            <textarea id="message" name="message" required 
+                                      data-zh-placeholder="请详细描述您的需求或问题..." 
+                                      data-en-placeholder="Please describe your requirements or questions in detail..."
+                                      placeholder="请详细描述您的需求或问题..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" id="submitBtn" data-zh="发送消息" data-en="Send Message">
+                            <i class="fas fa-paper-plane"></i> <span>发送消息</span>
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- 联系信息 -->
+                <div class="contact-info">
+                    <h2 data-zh="联系方式" data-en="Contact Information">联系方式</h2>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 data-zh="服务热线" data-en="Service Hotline">服务热线</h3>
+                                <p>+86-400-888-8888</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 data-zh="电子邮箱" data-en="Email">电子邮箱</h3>
+                                <p>info@fundecors.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 data-zh="服务时间" data-en="Service Hours">服务时间</h3>
+                                <p data-zh="周一至周五 9:00-18:00" data-en="Monday to Friday 9:00-18:00">周一至周五 9:00-18:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 data-zh="技术支持" data-en="Technical Support">技术支持</h3>
+                                <p data-zh="7×24小时在线服务" data-en="7×24 hours online service">7×24小时在线服务</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 40px;">
+                        <h3 style="color: #333; margin-bottom: 20px;" data-zh="快速服务" data-en="Quick Service">快速服务</h3>
+                        <p style="color: #666; line-height: 1.6;" data-zh="• 样品申请：24小时内响应<br>• 技术咨询：专业工程师在线解答<br>• 定制需求：48小时内提供方案<br>• 订单查询：实时跟踪服务" 
+                           data-en="• Sample request: Response within 24 hours<br>• Technical consultation: Professional engineers online<br>• Custom requirements: Solution within 48 hours<br>• Order tracking: Real-time tracking service">
+                            • 样品申请：24小时内响应<br>
+                            • 技术咨询：专业工程师在线解答<br>
+                            • 定制需求：48小时内提供方案<br>
+                            • 订单查询：实时跟踪服务
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 地图位置 -->
+    <section class="map-section">
+        <div class="map-container">
+            <div class="section-header">
+                <h2 data-zh="公司位置" data-en="Company Location">公司位置</h2>
+                <p data-zh="欢迎莅临我司参观指导" data-en="Welcome to visit our company">欢迎莅临我司参观指导</p>
+            </div>
+            
+            <div class="map-wrapper">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <div style="margin-top: 20px;" data-zh="公司位置地图" data-en="Company Location Map">公司位置地图</div>
+                    <div style="margin-top: 10px; font-size: 0.9rem; opacity: 0.8;" data-zh="中国广东省深圳市科技园南区" data-en="Science Park South, Shenzhen, Guangdong Province, China">
+                        中国广东省深圳市科技园南区
+                    </div>
+                </div>
+            </div>
+            
+            <div class="office-info">
+                <h3 data-zh="公司地址" data-en="Company Address">公司地址</h3>
+                
+                <div class="office-address">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong data-zh="总部地址：" data-en="Headquarters:">总部地址：</strong><br>
+                        <span data-zh="中国广东省深圳市科技园南区A座15楼" data-en="15F, Building A, Science Park South, Shenzhen, Guangdong Province, China">
+                        中国广东省深圳市科技园南区A座15楼
+                        <br>
+                        <span data-zh="邮编：518057" data-en="Postal Code: 518057">邮编：518057</span>
+                    </div>
+                </div>
+                
+                <div class="office-address">
+                    <i class="fas fa-factory"></i>
+                    <div>
+                        <strong>生产基地：</strong><br>
+                        深圳市宝安区沙井街道创新工业园<br>
+                        占地面积：5000平方米
+                    </div>
+                </div>
+                
+                <div class="office-address">
+                    <i class="fas fa-plane"></i>
+                    <div>
+                        <strong>交通指引：</strong><br>
+                        地铁：11号线后瑞站D出口<br>
+                        机场：宝安国际机场25公里<br>
+                        高铁：深圳北站30公里
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常见问题 -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>常见问题</h2>
+                <p>为您解答常见疑问</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>如何选择合适的电阻规格？</span>
+                        <i class="fas fa-chevron-down faq-arrow"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>选择电阻规格需要考虑以下因素：<br>
+                        1. 功率要求：根据电路功率需求选择合适的功率等级<br>
+                        2. 阻值精度：根据应用精度要求选择相应的精度等级<br>
+                        3. 工作环境：考虑温度、湿度等环境因素<br>
+                        4. 安装方式：根据空间限制选择合适的封装形式<br>
+                        您可以联系我们的技术团队，获得专业的选型建议。</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>样品申请流程是怎样的？</span>
+                        <i class="fas fa-chevron-down faq-arrow"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>样品申请流程：<br>
+                        1. 在线提交样品申请表<br>
+                        2. 技术团队评估需求（1-2个工作日）<br>
+                        3. 确认样品规格和数量<br>
+                        4. 安排样品生产和发货<br>
+                        5. 客户收到样品进行测试<br>
+                        6. 技术支持配合测试和优化</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>定制产品的最小起订量是多少？</span>
+                        <i class="fas fa-chevron-down faq-arrow"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>定制产品最小起订量：<br>
+                        • 标准定制：1000件/规格<br>
+                        • 复杂定制：500件/规格<br>
+                        • 特殊情况可协商，请直接联系我们的销售团队<br>
+                        • 长期合作客户可享受更灵活的起订量政策</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>产品交货周期是多久？</span>
+                        <i class="fas fa-chevron-down faq-arrow"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>产品交货周期：<br>
+                        • 标准产品：7-15个工作日<br>
+                        • 定制产品：15-30个工作日<br>
+                        • 加急服务：标准产品可申请3-5个工作日加急<br>
+                        • 大批量订单：交货期可能延长，请与销售确认</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>是否提供技术支持服务？</span>
+                        <i class="fas fa-chevron-down faq-arrow"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>我们提供全方位技术支持：<br>
+                        • 产品选型指导：帮助客户选择最适合的产品规格<br>
+                        • 应用技术支持：解答产品应用中的技术问题<br>
+                        • 现场技术支持：重大项目可提供现场指导<br>
+                        • 培训服务：为客户的工程师提供产品培训<br>
+                        • 7×24小时热线：紧急技术问题随时响应</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FUNDÉCORS</h3>
+                    <p>专业大功率厚膜电阻制造商，致力于为客户提供高品质、高性能的电阻产品。</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-wechat"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>产品中心</h3>
+                    <ul>
+                        <li><a href="products.html">大功率厚膜电阻</a></li>
+                        <li><a href="products.html">精密厚膜电阻</a></li>
+                        <li><a href="products.html">高压厚膜电阻</a></li>
+                        <li><a href="products.html">定制电阻</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>技术支持</h3>
+                    <ul>
+                        <li><a href="technology.html">技术规格</a></li>
+                        <li><a href="technology.html">产品选型</a></li>
+                        <li><a href="technology.html">应用指南</a></li>
+                        <li><a href="technology.html">下载中心</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +86-400-888-8888</li>
+                        <li><i class="fas fa-envelope"></i> info@fundecors.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 中国广东省深圳市科技园南区</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FUNDÉCORS. All rights reserved. | <a href="#" style="color: #fff;">隐私政策</a> | <a href="#" style="color: #fff;">网站地图</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // FAQ切换功能
+        function toggleFaq(element) {
+            const answer = element.nextElementSibling;
+            const allQuestions = document.querySelectorAll('.faq-question');
+            const allAnswers = document.querySelectorAll('.faq-answer');
+            
+            // 关闭其他所有FAQ
+            allQuestions.forEach(q => q.classList.remove('active'));
+            allAnswers.forEach(a => a.classList.remove('active'));
+            
+            // 切换当前FAQ
+            element.classList.toggle('active');
+            answer.classList.toggle('active');
+        }
+        
+        // 表单提交处理
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            const form = document.getElementById('contactForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const successMessage = document.getElementById('successMessage');
+            const errorMessage = document.getElementById('errorMessage');
+            
+            // 隐藏消息
+            successMessage.style.display = 'none';
+            errorMessage.style.display = 'none';
+            
+            // 验证表单
+            if (!validateForm('contactForm')) {
+                errorMessage.style.display = 'block';
+                return false;
+            }
+            
+            // 显示加载状态
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> 发送中...';
+            
+            // 模拟发送过程
+            setTimeout(() => {
+                // 显示成功消息
+                successMessage.style.display = 'block';
+                
+                // 重置表单
+                form.reset();
+                
+                // 恢复按钮状态
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> 发送消息';
+                
+                // 滚动到顶部
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                
+                // 3秒后隐藏成功消息
+                setTimeout(() => {
+                    successMessage.style.display = 'none';
+                }, 5000);
+                
+            }, 2000);
+        }
+        
+        // 添加输入实时验证
+        document.addEventListener('DOMContentLoaded', function() {
+            const inputs = document.querySelectorAll('#contactForm input, #contactForm select, #contactForm textarea');
+            
+            inputs.forEach(input => {
+                input.addEventListener('blur', function() {
+                    if (this.value.trim()) {
+                        clearError(this);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
